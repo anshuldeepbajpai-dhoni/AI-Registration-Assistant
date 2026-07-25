@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Result</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Registration Result</h1>
+
+<h2>{{ name }}</h2>
+
+<p>
+
+Selected Course
+
+<b>{{ course }}</b>
+
+</p>
+
+{% if eligible %}
+
+<h2 style="color:green">
+
+✅ Eligible
+
+</h2>
+
+{% else %}
+
+<h2 style="color:red">
+
+❌ Not Eligible
+
+</h2>
+
+{% endif %}
+
+<a href="/">
+
+<button>
+
+Go Back
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

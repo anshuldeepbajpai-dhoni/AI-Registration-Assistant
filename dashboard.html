@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Dashboard</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Welcome {{name}}</h1>
+
+{% if eligible %}
+
+<h2 style="color:green">
+✅ Eligible
+</h2>
+
+{% else %}
+
+<h2 style="color:red">
+❌ Not Eligible
+</h2>
+
+{% endif %}
+
+<h3>Selected Course</h3>
+
+<p>{{course}}</p>
+
+<hr>
+
+<h3>Recommended Courses</h3>
+
+<ul>
+
+{% for item in recommendations %}
+
+<li>{{item}}</li>
+
+{% endfor %}
+
+</ul>
+
+<hr>
+
+<h3>Registration Progress</h3>
+
+<div class="progress">
+
+<div class="progress-bar">
+
+80%
+
+</div>
+
+</div>
+
+<hr>
+
+<h3>Registration Steps</h3>
+
+<ol>
+
+<li>Verify Profile</li>
+
+<li>Select Courses</li>
+
+<li>Eligibility Check</li>
+
+<li>Submit Registration</li>
+
+<li>Download Receipt</li>
+
+</ol>
+
+<h3>Frequently Asked Questions</h3>
+
+<details>
+    <summary>How many credits can I register?</summary>
+    <p>Maximum 24 credits per semester.</p>
+</details>
+
+<details>
+    <summary>Can I change electives later?</summary>
+    <p>Yes, before the registration deadline.</p>
+</details>
+
+<details>
+    <summary>How do I download my receipt?</summary>
+    <p>Visit your student dashboard after submission.</p>
+</details>
+
+<hr>
+
+<h3>Need Help?</h3>
+
+<p>
+Ask the AI anything about registration,
+course eligibility or recommendations.
+</p>
+
+<a href="/chat">
+
+<button>
+
+🤖 Open AI Registration Assistant
+
+</button>
+
+</a>
+
+<a href="/">
+    <button>
+        Register Another Student
+    </button>
+</a>
+
+<a href="/">
+
+<button>
+
+Register Another Student
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>AI Registration Assistant</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>🤖 AI Registration Assistant</h1>
+
+<p>
+Ask questions about registration,
+eligibility,
+courses,
+semester planning,
+or university policies.
+</p>
+
+<div id="chat-box"></div>
+
+<input
+id="message"
+type="text"
+placeholder="Example: Am I eligible for Machine Learning?">
+
+<button onclick="sendMessage()">
+
+Ask AI
+
+</button>
+
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
